@@ -1,0 +1,21 @@
+# Datasets and generated training assets
+data/
+PlantVillage/
+models/
+*.h5
+*.hdf5
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache/artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS files
+.DS_Store
